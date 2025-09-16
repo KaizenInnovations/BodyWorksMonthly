@@ -50,9 +50,10 @@
             <button id="month-to-month-btn" class="nav-button kaizen-green text-white font-semibold py-2 px-4 sm:px-6 rounded-lg shadow-lg">
                 Month to Month
             </button>
-            <button id="paid-in-full-btn" class="nav-button kaizen-green-text border-2 kaizen-green-border font-semibold py-2 px-4 sm:px-6 rounded-lg hover:bg-[#00bf63] hover:text-white">
+            <!-- Changed this from a button to an anchor tag -->
+            <a href="https://kaizeninnovations.github.io/BodyWorksPIF/" class="nav-button kaizen-green-text border-2 kaizen-green-border font-semibold py-2 px-4 sm:px-6 rounded-lg hover:bg-[#00bf63] hover:text-white">
                 Paid in Full
-            </button>
+            </a>
         </nav>
 
         <!-- Main Content Area -->
@@ -137,13 +138,7 @@
                  </div>
             </div>
 
-            <!-- Placeholder for Paid in Full Section -->
-            <div id="paid-in-full-content" class="hidden">
-                <div class="bg-gray-900/50 border border-gray-700 rounded-xl p-8 max-w-md mx-auto">
-                    <h2 class="text-3xl font-bold mb-4">Paid in Full Options</h2>
-                    <p class="text-gray-300">Details about our paid-in-full discounts and options will be available here shortly.</p>
-                </div>
-            </div>
+            <!-- The Paid in Full section is removed as it's now a direct link -->
 
         </main>
     </div>
@@ -153,7 +148,7 @@
         const buttons = [
             // { id: 'online-coaching-btn', contentId: 'online-coaching-content' }, // Removed as it is now a link
             { id: 'month-to-month-btn', contentId: 'month-to-month-content' },
-            { id: 'paid-in-full-btn', contentId: 'paid-in-full-content' },
+            // { id: 'paid-in-full-btn', contentId: 'paid-in-full-content' }, // Removed as it is now a link
         ];
 
         // Set initial state
@@ -193,5 +188,3 @@
 
 </body>
 </html>
-
-
