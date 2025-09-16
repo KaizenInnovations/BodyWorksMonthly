@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaizen Body Works - Month to Month</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            /* Creates the green glow effect from the top */
+            background-image: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 191, 99, 0.3), rgba(0, 0, 0, 0));
+        }
+        .kaizen-green {
+            background-color: #00bf63;
+        }
+        .kaizen-green-text {
+            color: #00bf63;
+        }
+        .kaizen-green-border {
+            border-color: #00bf63;
+        }
+        /* Custom styles for button transitions */
+        .nav-button {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased">
+
+    <div class="container mx-auto px-4 py-12 sm:py-20 text-center">
+
+        <!-- Header Section -->
+        <header class="mb-10">
+            <h1 class="text-5xl sm:text-7xl font-black tracking-wider uppercase">Kaizen</h1>
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-wide text-gray-300">BODY WORKS</h2>
+            <p class="mt-4 text-md sm:text-lg text-gray-200 max-w-2xl mx-auto">Command Presence! Build a Body That Speaks Before You Do.</p>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="flex justify-center items-center space-x-2 sm:space-x-4 mb-12">
+            <a href="https://kaizeninnovations.github.io/BodyWorksOnline/" class="nav-button kaizen-green-text border-2 kaizen-green-border font-semibold py-2 px-4 sm:px-6 rounded-lg hover:bg-[#00bf63] hover:text-white">
+                Online Coaching
+            </a>
+            <button id="month-to-month-btn" class="nav-button kaizen-green text-white font-semibold py-2 px-4 sm:px-6 rounded-lg shadow-lg">
+                Month to Month
+            </button>
+            <button id="paid-in-full-btn" class="nav-button kaizen-green-text border-2 kaizen-green-border font-semibold py-2 px-4 sm:px-6 rounded-lg hover:bg-[#00bf63] hover:text-white">
+                Paid in Full
+            </button>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main>
+            <!-- Online Coaching Section (No longer needed for tab functionality) -->
+            <div id="online-coaching-content" class="hidden">
+                <p>Redirecting to Online Coaching...</p>
+            </div>
+
+            <!-- Month to Month Section -->
+            <div id="month-to-month-content">
+                 <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                    <!-- Tier 1 Card -->
+                    <div class="bg-gray-900/50 backdrop-blur-sm border border-gray-700 rounded-xl p-8 text-left flex flex-col h-full">
+                        <h3 class="text-2xl font-bold mb-2 uppercase">Tier 1: The Foundation Program</h3>
+                        <p class="text-gray-400 mb-4">Recurring Subscription</p>
+                        <div class="mb-6">
+                            <span class="text-5xl font-extrabold">$520</span>
+                            <span class="text-xl font-semibold text-gray-300"> USD/month</span>
+                        </div>
+                        <div class="flex-grow">
+                            <p class="font-semibold mb-3">What's included:</p>
+                            <ul class="space-y-3 text-gray-300">
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Frequency: 2 Sessions Per Week (8 sessions/month)</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Rate: $65/Session</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>8 One-on-One Hour-Long Training Sessions</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Customized Workout Program for Off-Days</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>24/7 Text Support for Questions & Motivation (within reason)</li>
+                            </ul>
+                        </div>
+                        <p class="text-gray-400 mt-6 mb-8">This is for building a solid base and creating lasting habits.</p>
+                        <a href="https://app.hubfit.io/plan/68ba844c21fd7a56d9747bab" target="_blank" rel="noopener noreferrer" class="w-full block text-center kaizen-green-text border-2 kaizen-green-border font-bold py-3 px-6 rounded-lg mt-auto hover:bg-green-500 hover:text-white transition-colors duration-300">Continue</a>
+                    </div>
+
+                    <!-- Tier 2 Card (Best Value) -->
+                    <div class="bg-gray-900/50 backdrop-blur-sm border-2 kaizen-green-border rounded-xl p-8 text-left flex flex-col h-full shadow-lg shadow-green-500/20">
+                         <h3 class="text-2xl font-bold mb-2 uppercase">Tier 2: The Accelerator Program <span class="text-lg kaizen-green-text normal-case">(Best Value)</span></h3>
+                        <p class="text-gray-400 mb-4">Recurring Subscription</p>
+                        <div class="mb-6">
+                            <span class="text-5xl font-extrabold">$720</span>
+                            <span class="text-xl font-semibold text-gray-300"> USD/month</span>
+                        </div>
+                        <div class="flex-grow">
+                            <p class="font-semibold mb-3">What's included:</p>
+                            <ul class="space-y-3 text-gray-300">
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Frequency: 3 Sessions Per Week (12 sessions/month)</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Rate: $60/Session</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>12 One-on-One Hour-Long Training Sessions</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Customized Workout Program for Off-Days</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Full Nutrition Guidance & Macro Plan</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Weekly Check-in for Accountability</li>
+                            </ul>
+                        </div>
+                        <p class="text-gray-400 mt-6 mb-8">This is our most popular program, designed for serious results and a total lifestyle change.</p>
+                        <a href="https://app.hubfit.io/plan/68ba849f21fd7a56d97482eb" target="_blank" rel="noopener noreferrer" class="w-full block text-center kaizen-green text-white font-bold py-3 px-6 rounded-lg mt-auto hover:bg-green-500 transition-colors duration-300">Continue</a>
+                    </div>
+
+                    <!-- Tier 3 Card -->
+                    <div class="bg-gray-900/50 backdrop-blur-sm border border-gray-700 rounded-xl p-8 text-left flex flex-col h-full">
+                         <h3 class="text-2xl font-bold mb-2 uppercase">Tier 3: The VIP Transformation Program</h3>
+                        <p class="text-gray-400 mb-4">Recurring Subscription</p>
+                        <div class="mb-6">
+                            <span class="text-5xl font-extrabold">$880</span>
+                            <span class="text-xl font-semibold text-gray-300"> USD/month</span>
+                        </div>
+                        <div class="flex-grow">
+                            <p class="font-semibold mb-3">What's included:</p>
+                            <ul class="space-y-3 text-gray-300">
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Frequency: 4 Sessions Per Week (16 sessions/month)</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Rate: $55/Session</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>16 One-on-One Hour-Long Training Sessions</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Customized Workout Program for Off-Days</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Full Nutrition Guidance & Macro Plan</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Weekly Check-in for Accountability</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Monthly Body Composition Analysis</li>
+                                <li class="flex items-start"><svg class="w-5 h-5 kaizen-green-text mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Pharmacology Coaching</li>
+                            </ul>
+                        </div>
+                        <p class="text-gray-400 mt-6 mb-8">For the person who is 100% committed and demands the highest level of service and accountability.</p>
+                        <a href="https://app.hubfit.io/plan/68ba852721fd7a56d9748b95" target="_blank" rel="noopener noreferrer" class="w-full block text-center kaizen-green-text border-2 kaizen-green-border font-bold py-3 px-6 rounded-lg mt-auto hover:bg-green-500 hover:text-white transition-colors duration-300">Continue</a>
+                    </div>
+                 </div>
+            </div>
+
+            <!-- Placeholder for Paid in Full Section -->
+            <div id="paid-in-full-content" class="hidden">
+                <div class="bg-gray-900/50 border border-gray-700 rounded-xl p-8 max-w-md mx-auto">
+                    <h2 class="text-3xl font-bold mb-4">Paid in Full Options</h2>
+                    <p class="text-gray-300">Details about our paid-in-full discounts and options will be available here shortly.</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script>
+        // --- Tab Navigation Logic ---
+        const buttons = [
+            // { id: 'online-coaching-btn', contentId: 'online-coaching-content' }, // Removed as it is now a link
+            { id: 'month-to-month-btn', contentId: 'month-to-month-content' },
+            { id: 'paid-in-full-btn', contentId: 'paid-in-full-content' },
+        ];
+
+        // Set initial state
+        document.getElementById('month-to-month-content').classList.remove('hidden');
+
+
+        buttons.forEach(buttonInfo => {
+            const buttonEl = document.getElementById(buttonInfo.id);
+            if (buttonEl) { // Check if button exists
+                buttonEl.addEventListener('click', () => {
+                    // Hide all content
+                    buttons.forEach(b => {
+                        const content = document.getElementById(b.contentId);
+                        if (content) content.classList.add('hidden');
+                    });
+
+                    // Deactivate all buttons
+                    buttons.forEach(b => {
+                        const btn = document.getElementById(b.id);
+                        if (btn) {
+                            btn.classList.remove('kaizen-green', 'text-white');
+                            btn.classList.add('kaizen-green-text', 'border-2', 'kaizen-green-border');
+                        }
+                    });
+
+                    // Show selected content
+                    const selectedContent = document.getElementById(buttonInfo.contentId);
+                    if (selectedContent) selectedContent.classList.remove('hidden');
+                    
+                    // Activate selected button
+                    buttonEl.classList.add('kaizen-green', 'text-white');
+                    buttonEl.classList.remove('kaizen-green-text', 'border-2', 'kaizen-green-border');
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
+
+
